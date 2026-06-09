@@ -6,28 +6,55 @@ informar se o aluno foi aprovado, ficou em recuperação ou foi reprovado.
 Código iniciado, o método LerNota ( ) é chamado, ele leva a string como mensagem 9Nota 1:; Nota 2: ...
 */
 
+/*
+static string LerNomeAluno()
+{
+    Console.Write("Digite o nome do aluno: ");
+    return Console.ReadLine()!;
+}
+ 
 static double LerNota(string mensagem)
 {
     Console.Write(mensagem);
     double nota = double.Parse(Console.ReadLine()!);
-
     return nota;
 }
-
-
+ 
+static double CalcularMedia(double nota1, double nota2, double nota3)
+{
+    return (nota1 + nota2 + nota3) / 3;
+}
+ 
+static string VerificarSituacao(double media)
+{
+    if (media >= 7.0)
+        return "Aprovado";
+    else if (media >= 5.0)
+        return "Recuperação";
+    else
+        return "Reprovado";
+}
+ 
+static void ExibirResultado(string nome, double media, string situacao)
+{
+    Console.WriteLine($"\nAluno: {nome}");
+    Console.WriteLine($"Média Final: {media:F2}");
+    Console.WriteLine($"Situação: {situacao}");
+}
+ 
 static void ExecutarSistema()
 {
     string nome = LerNomeAluno();
-
+ 
     double nota1 = LerNota("Nota 1: ");
     double nota2 = LerNota("Nota 2: ");
     double nota3 = LerNota("Nota 3: ");
-
+ 
     double media = CalcularMedia(nota1, nota2, nota3);
-
     string situacao = VerificarSituacao(media);
-
+ 
     ExibirResultado(nome, media, situacao);
 }
-
+ 
 ExecutarSistema();
+*/
